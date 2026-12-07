@@ -41,7 +41,7 @@ def show_menu():
     print("\n---Shoping List Menu---")
     print("1. View the shopping list")
     print("2. Add an item")
-    print("3. REmove an item")
+    print("3. Remove an item")
     print("4. Clear list")
     print("5. Exit")
 
